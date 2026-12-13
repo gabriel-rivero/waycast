@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Service
+Name=waycast
+Comment=Drive the local OpenCode agent from KRunner
+Icon=system-run
+X-KDE-ServiceTypes=Plasma/Runner
+X-KDE-PluginInfo-Name=waycast
+X-KDE-PluginInfo-Version=0.2.0
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=DBus2
+X-Plasma-Request-Actions-Once=true
+X-Plasma-DBusRunner-Service=org.kde.waycast.runner
+X-Plasma-DBusRunner-Path=/waycast
+X-Plasma-Runner-Syntaxes=wc :q:
+X-Plasma-Runner-Syntax-Descriptions=Drive the local agent harness with :q:

@@ -1,0 +1,19 @@
+[events]
+# Default project directory for sessions created by events.
+directory = "~"
+# Start the agent when an event arrives (false = queue it in the inbox).
+resume = true
+
+# USB microphone connected -> ask the agent to make it the default input.
+[[rule]]
+name = "usb-mic"
+kind = "device"
+match = "mic"
+prompt = "A microphone was connected ({device}). Set it as the default PipeWire/PulseAudio input and confirm the active source."
+
+# Build finished -> ask the agent to look at the result.
+[[rule]]
+name = "build-failed"
+kind = "build"
+match = "failed"
+prompt = "The build in {directory} finished with status {status}: {message}. Investigate and summarize the failure."

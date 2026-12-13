@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "waycast"
+version = "0.2.0"
+description = "A KRunner control surface for local agent harnesses (OpenCode first)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "waycast contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+dbus = ["dbus-python", "PyGObject"]
+
+[project.scripts]
+waycast-runner = "waycast.runner:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["waycast"]

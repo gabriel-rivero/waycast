@@ -1,0 +1,11 @@
+[Unit]
+Description=waycast device event bridge
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=@BIN@/waycast-event watch --subsystem sound
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
