@@ -44,7 +44,6 @@ Alt+Space ─▶ KRunner ─▶ waycast D-Bus runner ─▶ router ─▶ OpenCo
 ```sh
 ./packaging/install.sh
 ```
-
 Installs `~/.local/bin/waycast-runner`, the KRunner metadata under
 `~/.local/share/krunner/`, and a D-Bus activation service; reloads the bus and
 restarts KRunner. No root.

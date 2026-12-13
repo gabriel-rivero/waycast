@@ -13,6 +13,6 @@ pkgbase = waycast
 	optdepends = krunner: KRunner integration
 	optdepends = wl-clipboard: clipboard fallback when Klipper is unavailable
 	source = waycast-0.5.0.tar.gz::https://github.com/grivero/waycast/archive/v0.5.0.tar.gz
-	sha256sums = SKIP
+	sha256sums = e4d961afdf1f233d901b39d466bcf2d705970e466745b080ab97e160aa1e63ef
 
 pkgname = waycast

@@ -14,7 +14,7 @@ optdepends=(
   'wl-clipboard: clipboard fallback when Klipper is unavailable'
 )
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('SKIP')  # replace with the release tarball checksum
+sha256sums=('e4d961afdf1f233d901b39d466bcf2d705970e466745b080ab97e160aa1e63ef')
 
 check() {
   cd "$srcdir/$pkgname-$pkgver"
