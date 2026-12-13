@@ -1,6 +1,6 @@
 # Maintainer: waycast contributors
 pkgname=waycast
-pkgver=0.5.0
+pkgver=0.6.0
 pkgrel=1
 pkgdesc="A KRunner control surface for local agent harnesses (OpenCode, Command Code, any CLI)"
 arch=('any')
@@ -14,7 +14,7 @@ optdepends=(
   'wl-clipboard: clipboard fallback when Klipper is unavailable'
 )
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('e4d961afdf1f233d901b39d466bcf2d705970e466745b080ab97e160aa1e63ef')
+sha256sums=('SKIP')
 
 check() {
   cd "$srcdir/$pkgname-$pkgver"

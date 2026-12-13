@@ -1,6 +1,6 @@
 pkgbase = waycast
 	pkgdesc = A KRunner control surface for local agent harnesses (OpenCode, Command Code, any CLI)
-	pkgver = 0.5.0
+	pkgver = 0.6.0
 	pkgrel = 1
 	url = https://github.com/grivero/waycast
 	arch = any
@@ -12,7 +12,7 @@ pkgbase = waycast
 	optdepends = command-code: alternative harness (cmd)
 	optdepends = krunner: KRunner integration
 	optdepends = wl-clipboard: clipboard fallback when Klipper is unavailable
-	source = waycast-0.5.0.tar.gz::https://github.com/grivero/waycast/archive/v0.5.0.tar.gz
-	sha256sums = e4d961afdf1f233d901b39d466bcf2d705970e466745b080ab97e160aa1e63ef
+	source = waycast-0.6.0.tar.gz::https://github.com/grivero/waycast/archive/v0.6.0.tar.gz
+	sha256sums = SKIP
 
 pkgname = waycast

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "waycast"
-version = "0.2.0"
+version = "0.6.0"
 description = "A KRunner control surface for local agent harnesses (OpenCode first)"
 readme = "README.md"
 requires-python = ">=3.11"
