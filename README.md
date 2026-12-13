@@ -64,6 +64,8 @@ waycast is a control surface, not an agent. Pick the harness in
 | `opencode` (default) | Live sessions, approvals, forms, synthetic events, transcript TUI |
 | `commandcode` | Headless `cmd -p`, a local session registry, per-directory `--continue` continuity |
 | `command` | Any CLI harness via templates; local session registry |
+| `hermes` | Preset: `hermes chat -q` / `hermes --continue` |
+| `openclaw` | Preset: `openclaw agent exec` / `openclaw resume` |
 
 ```toml
 [harness]
@@ -79,16 +81,17 @@ and delivered on the next task (there is no live session to resume).
 
 ### Any CLI harness (Hermes, OpenClaw, …)
 
-If a harness has a CLI, wire it with the `command` adapter — no vendor-specific code:
+If a harness has a CLI, wire it with the `command` adapter — no vendor-specific code.
+`hermes` and `openclaw` are built-in presets; `[command]` overrides any template:
 
 ```toml
 [harness]
-adapter = "command"
+adapter = "hermes"     # or "openclaw", or "command"
 
 [command]
-generate = "hermes ask {prompt}"
-task = "hermes run {prompt}"
-transcript = "hermes"
+generate = "hermes chat -q {prompt}"
+task = "hermes chat -q {prompt}"
+transcript = "hermes --continue"
 ```
 
 `{prompt}` is always passed as a single argument and `{cwd}` is the session directory.

@@ -10,9 +10,9 @@ yolo = false
 timeout = 180
 
 [command]
-# adapter = "command" wires any CLI harness (Hermes, OpenClaw, your own tool).
+# adapter = "command" wires any CLI harness; "hermes" and "openclaw" are presets.
 # {prompt} is always passed as one argument; {cwd} is the session directory.
-# generate = "hermes ask {prompt}"
-# task = "hermes run {prompt}"
-# transcript = "hermes"
+# generate = "hermes chat -q {prompt}"
+# task = "hermes chat -q {prompt}"
+# transcript = "hermes --continue"
 # timeout = 180

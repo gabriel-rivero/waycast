@@ -25,6 +25,19 @@ from pathlib import Path
 from .. import config
 from .base import AdapterError, Session
 
+PRESETS = {
+    "hermes": {
+        "generate": "hermes chat -q {prompt}",
+        "task": "hermes chat -q {prompt}",
+        "transcript": "hermes --continue",
+    },
+    "openclaw": {
+        "generate": "openclaw agent exec {prompt}",
+        "task": "openclaw agent exec --cwd {cwd} {prompt}",
+        "transcript": "openclaw resume",
+    },
+}
+
 
 def _now() -> int:
     return int(datetime.now(timezone.utc).timestamp() * 1000)

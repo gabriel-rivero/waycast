@@ -70,6 +70,26 @@ class CommandAdapterTest(unittest.TestCase):
     def test_factory_selects_command(self):
         self.assertIsInstance(create("command"), CommandAdapter)
 
+    def test_hermes_preset(self):
+        with mock.patch("waycast.config.command_templates", return_value={}):
+            adapter = create("hermes")
+        self.assertTrue(adapter.available())
+        self.assertIn("hermes chat -q", adapter.generate_template)
+        self.assertIn("--continue", adapter.transcript_template)
+
+    def test_openclaw_preset(self):
+        with mock.patch("waycast.config.command_templates", return_value={}):
+            adapter = create("openclaw")
+        self.assertIn("openclaw agent exec", adapter.generate_template)
+        self.assertIn("--cwd", adapter.task_template)
+
+    def test_config_overrides_preset(self):
+        with mock.patch(
+            "waycast.config.command_templates", return_value={"generate": "custom {prompt}"}
+        ):
+            adapter = create("hermes")
+        self.assertEqual(adapter.generate_template, "custom {prompt}")
+
     def test_unavailable_without_template(self):
         self.assertFalse(CommandAdapter(templates={}).available())
 

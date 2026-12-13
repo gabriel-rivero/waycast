@@ -15,6 +15,11 @@ def create(name: str | None = None):
         from .command import CommandAdapter
 
         return CommandAdapter()
+    if chosen in {"hermes", "openclaw"}:
+        from .command import PRESETS, CommandAdapter
+
+        templates = {**PRESETS[chosen], **config.command_templates()}
+        return CommandAdapter(templates=templates)
     from .opencode import OpenCodeAdapter
 
     return OpenCodeAdapter()
